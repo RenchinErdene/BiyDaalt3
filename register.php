@@ -60,9 +60,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
             box-sizing: border-box;
         }
         
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+         body {
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            background: #111;
+            color: #eee;
+            background-image: url("background1.jpg");
+            background-size: cover;
+            background-attachment: fixed;
             min-height: 100vh;
             display: flex;
             justify-content: center;
@@ -71,13 +75,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         
         .register-container {
-            background: white;
+            background: rgba(17, 17, 17, 0.95);
             border-radius: 20px;
-            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
             padding: 40px;
             width: 100%;
             max-width: 450px;
             animation: slideIn 0.5s ease-out;
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
         
         @keyframes slideIn {
@@ -92,7 +97,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         }
         
         h1 {
-            color: #333;
+            color: #ffffffff;
             margin-bottom: 10px;
             font-size: 32px;
             text-align: center;
@@ -112,7 +117,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         label {
             display: block;
             margin-bottom: 8px;
-            color: #555;
+            color: #ffffffff;
             font-weight: 500;
             font-size: 14px;
         }
@@ -135,12 +140,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         .btn {
             width: 100%;
             padding: 14px;
-            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-            color: white;
+            background: linear-gradient(135deg, #fff 0%, #ddd 100%);
+            color: #111;
             border: none;
             border-radius: 10px;
             font-size: 16px;
-            font-weight: 600;
+            font-weight: 700;
             cursor: pointer;
             transition: transform 0.2s ease, box-shadow 0.2s ease;
             margin-top: 10px;
